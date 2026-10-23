@@ -13,6 +13,28 @@ I wanted to know how often Zero-shot, Few-shot and Chain-of-Thought prompts get 
 The write-up, with the results and what they mean for a business, lives here:
 **[Paid 6x more for worse answers](https://saadh393.github.io/projects/prompt-technique-cost)**
 
+## Charts from my run
+
+These come straight out of `charts.py`. Each run draws five, and here are two from each job.
+
+**Support ticket routing**
+
+<table>
+  <tr>
+    <td><img src="assets/routing-accuracy.png" alt="Accuracy by prompt technique for support ticket routing"></td>
+    <td><img src="assets/routing-cost-vs-accuracy.png" alt="Cost per 1,000 requests against accuracy for support ticket routing"></td>
+  </tr>
+</table>
+
+**Product catalog tagging**
+
+<table>
+  <tr>
+    <td><img src="assets/catalog-accuracy.png" alt="Accuracy by prompt technique for product catalog tagging"></td>
+    <td><img src="assets/catalog-cost-vs-accuracy.png" alt="Cost per 1,000 requests against accuracy for product catalog tagging"></td>
+  </tr>
+</table>
+
 ## What's in the test
 
 There are two jobs, 40 labeled items each, split into easy, medium and hard.
